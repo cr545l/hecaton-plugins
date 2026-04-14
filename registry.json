@@ -36,6 +36,15 @@
       "runtime": "node",
       "repository_url": "https://github.com/cr545l/hecaton-plugin-system-monitor",
       "tags": ["system", "monitor"]
+    },
+    {
+      "id": "claude-hook",
+      "name": "Claude State",
+      "description": "Status notification plugin using the Claude hook API",
+      "author": "cr545l",
+      "runtime": "node",
+      "repository_url": "https://github.com/cr545l/hecaton-plugin-claude-hook",
+      "tags": ["system", "monitor"]
     }
   ]
 }
