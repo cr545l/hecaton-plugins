@@ -45,6 +45,15 @@
       "runtime": "node",
       "repository_url": "https://github.com/cr545l/hecaton-plugin-claude-hook",
       "tags": ["system", "monitor"]
+    },
+    {
+      "id": "port-monitor",
+      "name": "Port Monitor",
+      "description": "Monitor port usage and availability",
+      "author": "cr545l",
+      "runtime": "node",
+      "repository_url": "https://github.com/cr545l/hecaton-plugin-port-monitor",
+      "tags": ["system", "monitor"]
     }
   ]
 }
