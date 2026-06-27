@@ -2,7 +2,7 @@
   "version": 1,
   "plugins": [
     {
-      "id": "claude-dashboard",
+      "id": "dev.hecaton.claude-dashboard",
       "name": "Claude Dashboard",
       "description": "Claude API usage dashboard for Hecaton",
       "author": "cr545l",
@@ -11,7 +11,7 @@
       "tags": ["claude", "dashboard", "api"]
     },
     {
-      "id": "codex-dashboard",
+      "id": "dev.hecaton.codex-dashboard",
       "name": "Codex Dashboard",
       "description": "Codex API usage dashboard for Hecaton",
       "author": "cr545l",
@@ -20,7 +20,7 @@
       "tags": ["codex", "dashboard", "api"]
     },
     {
-      "id": "git-client",
+      "id": "dev.hecaton.git-client",
       "name": "Git Client",
       "description": "Git client plugin for Hecaton",
       "author": "cr545l",
@@ -29,7 +29,7 @@
       "tags": ["git", "client"]
     },
     {
-      "id": "system-monitor",
+      "id": "dev.hecaton.system-monitor",
       "name": "System Monitor",
       "description": "System monitor plugin for Hecaton",
       "author": "cr545l",
@@ -38,7 +38,7 @@
       "tags": ["system", "monitor"]
     },
     {
-      "id": "claude-hook",
+      "id": "dev.hecaton.claude-hook",
       "name": "Claude State",
       "description": "Status notification plugin using the Claude hook API",
       "author": "cr545l",
@@ -47,7 +47,7 @@
       "tags": ["system", "monitor"]
     },
     {
-      "id": "port-monitor",
+      "id": "dev.hecaton.port-monitor",
       "name": "Port Monitor",
       "description": "Monitor port usage and availability",
       "author": "cr545l",
